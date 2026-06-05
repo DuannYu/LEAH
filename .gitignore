@@ -1,0 +1,6 @@
+*.pyc
+
+.vscode/
+dev_outputs/
+visual/
+exps/
